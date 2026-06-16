@@ -1,0 +1,22 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+app.cpython-310.pyc
+
+# Model & data files
+*.h5
+*.pkl
+*.csv
+output.png
+
+# React/Node
+spam-detector/node_modules/
+spam-detector/build/
+spam-detector/.pnp
+spam-detector/.pnp.js
+
+# OS
+.DS_Store
+*.log
